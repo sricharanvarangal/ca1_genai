@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Hades",
+    "genre": ["Roguelike", "Action"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S", "Nintendo Switch"],
+    "play_style": ["Solo", "Fast-paced"],
+    "estimated_completion_hours": 25,
+    "price_tier": "Under $50"
+  },
+  {
+    "title": "Stardew Valley",
+    "genre": ["Farming sim", "Role-playing"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S", "Nintendo Switch", "Mobile"],
+    "play_style": ["Solo", "Co-op", "Relaxed"],
+    "estimated_completion_hours": 50,
+    "price_tier": "Under $20"
+  },
+  {
+    "title": "It Takes Two",
+    "genre": ["Platformer", "Adventure"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S", "Nintendo Switch"],
+    "play_style": ["Co-op", "Story-driven"],
+    "estimated_completion_hours": 12,
+    "price_tier": "Under $50"
+  },
+  {
+    "title": "Elden Ring",
+    "genre": ["Action role-playing", "Soulslike"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S"],
+    "play_style": ["Solo", "Challenging", "Open world"],
+    "estimated_completion_hours": 60,
+    "price_tier": "Under $50"
+  },
+  {
+    "title": "Hollow Knight",
+    "genre": ["Metroidvania", "Action"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S", "Nintendo Switch"],
+    "play_style": ["Solo", "Exploration", "Challenging"],
+    "estimated_completion_hours": 30,
+    "price_tier": "Under $20"
+  },
+  {
+    "title": "A Short Hike",
+    "genre": ["Adventure", "Exploration"],
+    "platforms": ["PC", "Nintendo Switch"],
+    "play_style": ["Solo", "Relaxed", "Short"],
+    "estimated_completion_hours": 2,
+    "price_tier": "Under $20"
+  },
+  {
+    "title": "Outer Wilds",
+    "genre": ["Adventure", "Puzzle"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S", "Nintendo Switch"],
+    "play_style": ["Solo", "Exploration", "Story-driven"],
+    "estimated_completion_hours": 20,
+    "price_tier": "Under $50"
+  },
+  {
+    "title": "Balatro",
+    "genre": ["Deck-builder", "Roguelike"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S", "Nintendo Switch", "Mobile"],
+    "play_style": ["Solo", "Relaxed", "Strategic"],
+    "estimated_completion_hours": 15,
+    "price_tier": "Under $20"
+  },
+  {
+    "title": "Sea of Thieves",
+    "genre": ["Adventure", "Action"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S"],
+    "play_style": ["Co-op", "Online", "Open world"],
+    "estimated_completion_hours": 40,
+    "price_tier": "Under $50"
+  },
+  {
+    "title": "Celeste",
+    "genre": ["Platformer", "Indie"],
+    "platforms": ["PC", "PlayStation 5", "Xbox Series X|S", "Nintendo Switch"],
+    "play_style": ["Solo", "Challenging", "Story-driven"],
+    "estimated_completion_hours": 10,
+    "price_tier": "Under $20"
+  }
+]
